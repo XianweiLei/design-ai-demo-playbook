@@ -1,0 +1,10 @@
+{
+  "name": "design-ai-demo-playbook",
+  "version": "1.0.0",
+  "description": "设计 × AI 做 Demo 的 11 个提效方法：交互式演示稿（给人看）+ 通用 Agent Skill & AGENTS.md（给 AI 调用）",
+  "author": {
+    "name": "Xianwei Lei"
+  },
+  "repository": "https://github.com/XianweiLei/design-ai-demo-playbook",
+  "license": "MIT"
+}
